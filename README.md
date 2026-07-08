@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="AI Agent Developer Roadmap 2026" width="100%">
-
+<img width="100%" alt="Image" src="https://github.com/user-attachments/assets/241d93d9-2621-4b58-8f8d-fbe9147afb78" />
 <br>
 
 ![Stages](https://img.shields.io/badge/STAGES-25-0E1526?style=for-the-badge&labelColor=0A0F1E&color=FFB454)
