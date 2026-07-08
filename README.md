@@ -1,30 +1,141 @@
-# The AI Agent Developer Roadmap (2026)
-### From Zero to Production-Ready AI Agent Engineer
+<div align="center">
 
-**How to use this document:** This is a project-based, 80/20 roadmap. Every stage assumes you build something before moving on — reading without shipping code is the #1 way people stall out on roadmaps like this. Skills sections tell you *what*; Practice/Mini Project/Portfolio Project sections force you to prove it.
+# 🤖 The AI Agent Developer Roadmap (2026)
+### From Zero → Production-Ready AI Agent Engineer
 
-**A note on resources:** Instead of pinning exact YouTube video titles or URLs (which get deleted, renamed, or outdated within months — a real risk on a fast-moving 2026 topic like this), each stage names the *creators, channels, and official docs* worth searching. Search "[topic] site:youtube.com 2026" or check the official docs site listed — you'll get current, working links instead of dead ones from a 2024 snapshot.
+*A 100% project-based, no-fluff path to becoming an AI Agent Developer, AI Automation Engineer, AI Solutions Engineer, or AI Agent Instructor.*
+
+![Stages](https://img.shields.io/badge/stages-25-blueviolet)
+![Projects](https://img.shields.io/badge/portfolio%20projects-15%2B-success)
+![Interview Questions](https://img.shields.io/badge/interview%20questions-100-orange)
+![Focus](https://img.shields.io/badge/approach-project--based-blue)
+![Duration](https://img.shields.io/badge/duration-6--12%20months-informational)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+
+</div>
 
 ---
 
-## Learning Philosophy (applied throughout)
+## 🧭 How to Use This Roadmap
 
-- **80/20**: for every topic, you get the 20% of theory needed to build, then you build.
-- **No project, no stage complete.** Each stage has a Mini Project (small, single-session) and contributes to a Portfolio Project (multi-stage, cumulative).
+> **This is project-based, 80/20, and unapologetically practical.** Every stage assumes you build something before moving on — reading without shipping code is the #1 way people stall out on roadmaps like this. Each stage's *Skills* section tells you **what**; its *Practice / Mini Project* sections force you to **prove it**.
+
+**On resources:** instead of pinning exact YouTube video titles or URLs (which get deleted, renamed, or outdated within months in a field moving this fast), each stage names the **creators, channels, and official docs** worth searching. Search `"[topic] 2026"` and you'll get current, working links instead of dead ones.
+
+<details>
+<summary><b>📐 Learning Philosophy (click to expand)</b></summary>
+<br>
+
+- **80/20** — for every topic, the minimum theory needed to build, then you build.
+- **No project, no stage complete.** Every stage has a Mini Project (single session) feeding into a cumulative Portfolio Project.
 - **Debugging > tutorials.** You'll learn more from your RAG pipeline breaking than from a perfect walkthrough.
 
----
-
-# STAGE-BY-STAGE ROADMAP
-
-Each stage follows this template:
-**Objective · Why It Matters · Skills · Resources · Practice Tasks · Mini Project · Common Mistakes · Time Estimate**
-
-(Interview questions for every stage are consolidated into the **Top 100 Interview Questions** section near the end, organized by topic, so you're not seeing them 25 times over.)
+</details>
 
 ---
 
-## Stage 1 — Python for AI
+## 📋 Table of Contents
+
+- [🗺️ Roadmap Overview](#️-roadmap-overview)
+- [✅ Progress Tracker](#-progress-tracker)
+- [📚 Stage-by-Stage Curriculum](#-stage-by-stage-curriculum)
+  - [Foundations](#foundations)
+  - [Core Agent Building](#core-agent-building)
+  - [Multi-Agent & Protocols](#multi-agent--protocols)
+  - [Tooling & Breadth](#tooling--breadth)
+  - [Production Readiness](#production-readiness)
+  - [Ship & Grow](#ship--grow)
+- [🎯 Master Deliverables](#-master-deliverables)
+  - [6-Month Roadmap](#-1-the-6-month-roadmap-20-hrsweek--480-hours-total)
+  - [12-Month Roadmap](#️-2-the-12-month-roadmap-10-hrsweek--480-hours-total)
+  - [Notion Tracker Structure](#-3-notion-learning-tracker--structure-to-build)
+  - [GitHub Portfolio Plan](#-4-github-portfolio-plan)
+  - [Certification Plan](#-5-certification-plan)
+  - [Top 100 Interview Questions](#-6-top-100-ai-agent-developer-interview-questions-by-topic)
+  - [Top 100 Projects to Build](#️-7-top-100-ai-agent-projects-to-build-by-category)
+  - [Dependency Graph](#-8-dependency-graph-correct-learning-order)
+  - [What to Learn vs. Skip in 2026](#-9-what-to-learn-vs-what-to-skip-2026-industry-demand)
+  - [Reading List](#-10-continuously-updated-reading-list)
+
+---
+
+## 🗺️ Roadmap Overview
+
+| # | Stage | Focus |
+|---|---|---|
+| 1 | 🐍 **Python for AI** | [Jump ↓](#stage-1) |
+| 2 | 🔧 **Git & GitHub** | [Jump ↓](#stage-2) |
+| 3 | 🧠 **LLM Fundamentals** | [Jump ↓](#stage-3) |
+| 4 | ✍️ **Prompt Engineering** | [Jump ↓](#stage-4) |
+| 5 | 🔌 **APIs** | [Jump ↓](#stage-5) |
+| 6 | 🗄️ **Databases** | [Jump ↓](#stage-6) |
+| 7 | 📚 **RAG (Retrieval-Augmented Generation)** | [Jump ↓](#stage-7) |
+| 8 | 🦜 **LangChain** | [Jump ↓](#stage-8) |
+| 9 | 🕸️ **LangGraph** | [Jump ↓](#stage-9) |
+| 10 | 👥 **CrewAI** | [Jump ↓](#stage-10) |
+| 11 | 🤖 **AutoGen** | [Jump ↓](#stage-11) |
+| 12 | ⚖️ **AI Agent Frameworks Comparison** | [Jump ↓](#stage-12) |
+| 13 | 🔗 **MCP (Model Context Protocol)** | [Jump ↓](#stage-13) |
+| 14 | ⚙️ **Automation Platforms (n8n, Make, Zapier)** | [Jump ↓](#stage-14) |
+| 15 | 🟢 **OpenAI API** | [Jump ↓](#stage-15) |
+| 16 | 🌐 **Other AI APIs (Anthropic, Gemini, Groq, Mistral, OpenRouter, DeepSeek)** | [Jump ↓](#stage-16) |
+| 17 | 💾 **Memory** | [Jump ↓](#stage-17) |
+| 18 | 📊 **Agent Evaluation** | [Jump ↓](#stage-18) |
+| 19 | 🚀 **Deployment** | [Jump ↓](#stage-19) |
+| 20 | 🔒 **Security** | [Jump ↓](#stage-20) |
+| 21 | 🏭 **Production AI Agents (Build These)** | [Jump ↓](#stage-21) |
+| 22 | 💼 **Portfolio** | [Jump ↓](#stage-22) |
+| 23 | 🎤 **Interview Preparation** | [Jump ↓](#stage-23) |
+| 24 | 💰 **Freelancing** | [Jump ↓](#stage-24) |
+| 25 | 🎓 **Teaching AI Agents** | [Jump ↓](#stage-25) |
+
+---
+
+## ✅ Progress Tracker
+
+Copy this into your own README fork / Notion / issue tracker and check things off as you ship:
+
+- [ ] **Stage 1** 🐍 — Python for AI
+- [ ] **Stage 2** 🔧 — Git & GitHub
+- [ ] **Stage 3** 🧠 — LLM Fundamentals
+- [ ] **Stage 4** ✍️ — Prompt Engineering
+- [ ] **Stage 5** 🔌 — APIs
+- [ ] **Stage 6** 🗄️ — Databases
+- [ ] **Stage 7** 📚 — RAG (Retrieval-Augmented Generation)
+- [ ] **Stage 8** 🦜 — LangChain
+- [ ] **Stage 9** 🕸️ — LangGraph
+- [ ] **Stage 10** 👥 — CrewAI
+- [ ] **Stage 11** 🤖 — AutoGen
+- [ ] **Stage 12** ⚖️ — AI Agent Frameworks Comparison
+- [ ] **Stage 13** 🔗 — MCP (Model Context Protocol)
+- [ ] **Stage 14** ⚙️ — Automation Platforms (n8n, Make, Zapier)
+- [ ] **Stage 15** 🟢 — OpenAI API
+- [ ] **Stage 16** 🌐 — Other AI APIs (Anthropic, Gemini, Groq, Mistral, OpenRouter, DeepSeek)
+- [ ] **Stage 17** 💾 — Memory
+- [ ] **Stage 18** 📊 — Agent Evaluation
+- [ ] **Stage 19** 🚀 — Deployment
+- [ ] **Stage 20** 🔒 — Security
+- [ ] **Stage 21** 🏭 — Production AI Agents (Build These)
+- [ ] **Stage 22** 💼 — Portfolio
+- [ ] **Stage 23** 🎤 — Interview Preparation
+- [ ] **Stage 24** 💰 — Freelancing
+- [ ] **Stage 25** 🎓 — Teaching AI Agents
+
+---
+
+## 📚 Stage-by-Stage Curriculum
+
+Each stage follows: **Objective · Why It Matters · Skills · Resources · Practice Tasks · Mini Project · Common Mistakes · Time Estimate**
+
+> 💡 All 100 interview questions are consolidated by topic in [Master Deliverable #6](#-6-top-100-ai-agent-developer-interview-questions-by-topic) instead of being repeated in every stage.
+
+
+### Foundations
+<a name="foundations"></a>
+
+<a name="stage-1"></a>
+<details>
+<summary><h4>🐍 Stage 1 — Python for AI</h4></summary>
 
 **Objective:** Get fluent enough in Python that language syntax never slows you down when building agents.
 
@@ -48,9 +159,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1–2 weeks if you already code; 4 weeks if new to Python.
 
----
+</details>
 
-## Stage 2 — Git & GitHub
+<a name="stage-2"></a>
+<details>
+<summary><h4>🔧 Stage 2 — Git & GitHub</h4></summary>
 
 **Objective:** Version control fluency and a public GitHub presence that doubles as your portfolio.
 
@@ -74,9 +187,11 @@ Each stage follows this template:
 
 **Time Estimate:** 3–5 days.
 
----
+</details>
 
-## Stage 3 — LLM Fundamentals
+<a name="stage-3"></a>
+<details>
+<summary><h4>🧠 Stage 3 — LLM Fundamentals</h4></summary>
 
 **Objective:** Understand what's actually happening inside an LLM call well enough to debug weird agent behavior.
 
@@ -100,9 +215,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week.
 
----
+</details>
 
-## Stage 4 — Prompt Engineering
+<a name="stage-4"></a>
+<details>
+<summary><h4>✍️ Stage 4 — Prompt Engineering</h4></summary>
 
 **Objective:** Systematic, testable prompting — not vibes.
 
@@ -133,9 +250,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1–2 weeks.
 
----
+</details>
 
-## Stage 5 — APIs
+<a name="stage-5"></a>
+<details>
+<summary><h4>🔌 Stage 5 — APIs</h4></summary>
 
 **Objective:** Confidently integrate any third-party API an agent might need to call.
 
@@ -158,9 +277,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week.
 
----
+</details>
 
-## Stage 6 — Databases
+<a name="stage-6"></a>
+<details>
+<summary><h4>🗄️ Stage 6 — Databases</h4></summary>
 
 **Objective:** Choose and use the right storage layer for structured data, cache, and vector search.
 
@@ -183,9 +304,15 @@ Each stage follows this template:
 
 **Time Estimate:** 1.5–2 weeks.
 
----
+</details>
 
-## Stage 7 — RAG (Retrieval-Augmented Generation)
+
+### Core Agent Building
+<a name="core-agent-building"></a>
+
+<a name="stage-7"></a>
+<details>
+<summary><h4>📚 Stage 7 — RAG (Retrieval-Augmented Generation)</h4></summary>
 
 **Objective:** Build retrieval pipelines that actually improve answer quality — and know how to measure that improvement.
 
@@ -209,9 +336,11 @@ Each stage follows this template:
 
 **Time Estimate:** 2–3 weeks. **This is a portfolio-critical stage — don't rush it.**
 
----
+</details>
 
-## Stage 8 — LangChain
+<a name="stage-8"></a>
+<details>
+<summary><h4>🦜 Stage 8 — LangChain</h4></summary>
 
 **Objective:** Use LangChain for what it's actually good at in production: composable chains, tool integration, and the wider ecosystem (loaders, retrievers, integrations).
 
@@ -234,9 +363,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1.5–2 weeks.
 
----
+</details>
 
-## Stage 9 — LangGraph
+<a name="stage-9"></a>
+<details>
+<summary><h4>🕸️ Stage 9 — LangGraph</h4></summary>
 
 **Objective:** Build stateful, multi-step, controllable agent workflows — the current industry-standard approach for anything beyond a simple chain.
 
@@ -259,9 +390,15 @@ Each stage follows this template:
 
 **Time Estimate:** 2 weeks.
 
----
+</details>
 
-## Stage 10 — CrewAI
+
+### Multi-Agent & Protocols
+<a name="multi-agent--protocols"></a>
+
+<a name="stage-10"></a>
+<details>
+<summary><h4>👥 Stage 10 — CrewAI</h4></summary>
 
 **Objective:** Build multi-agent "crews" with defined roles, goals, and delegation — useful for tasks that naturally decompose into specialist roles.
 
@@ -284,9 +421,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week.
 
----
+</details>
 
-## Stage 11 — AutoGen
+<a name="stage-11"></a>
+<details>
+<summary><h4>🤖 Stage 11 — AutoGen</h4></summary>
 
 **Objective:** Understand Microsoft's conversation-driven multi-agent framework and when it beats CrewAI/LangGraph for a given problem.
 
@@ -309,9 +448,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week.
 
----
+</details>
 
-## Stage 12 — AI Agent Frameworks Comparison
+<a name="stage-12"></a>
+<details>
+<summary><h4>⚖️ Stage 12 — AI Agent Frameworks Comparison</h4></summary>
 
 **Objective:** Be able to justify, in a client meeting or interview, exactly which framework fits which problem — this is what separates a framework-tutorial-follower from an architect.
 
@@ -333,9 +474,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week (mostly the comparative mini project).
 
----
+</details>
 
-## Stage 13 — MCP (Model Context Protocol)
+<a name="stage-13"></a>
+<details>
+<summary><h4>🔗 Stage 13 — MCP (Model Context Protocol)</h4></summary>
 
 **Objective:** Understand and build against MCP — the emerging standard for connecting agents to tools/data across vendors, since this is central to where the ecosystem is heading in 2026.
 
@@ -358,9 +501,15 @@ Each stage follows this template:
 
 **Time Estimate:** 1–1.5 weeks.
 
----
+</details>
 
-## Stage 14 — Automation Platforms (n8n, Make, Zapier)
+
+### Tooling & Breadth
+<a name="tooling--breadth"></a>
+
+<a name="stage-14"></a>
+<details>
+<summary><h4>⚙️ Stage 14 — Automation Platforms (n8n, Make, Zapier)</h4></summary>
 
 **Objective:** Know when a no-code/low-code automation tool is the *right* answer instead of custom code.
 
@@ -383,9 +532,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week.
 
----
+</details>
 
-## Stage 15 — OpenAI API
+<a name="stage-15"></a>
+<details>
+<summary><h4>🟢 Stage 15 — OpenAI API</h4></summary>
 
 **Objective:** Deep fluency with OpenAI's API specifically, since it remains one of the two most-requested providers in client/job work.
 
@@ -408,9 +559,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1–1.5 weeks.
 
----
+</details>
 
-## Stage 16 — Other AI APIs (Anthropic, Gemini, Groq, Mistral, OpenRouter, DeepSeek)
+<a name="stage-16"></a>
+<details>
+<summary><h4>🌐 Stage 16 — Other AI APIs (Anthropic, Gemini, Groq, Mistral, OpenRouter, DeepSeek)</h4></summary>
 
 **Objective:** Be provider-agnostic — know each provider's actual differentiator so you pick the right model for cost/latency/capability.
 
@@ -433,9 +586,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week.
 
----
+</details>
 
-## Stage 17 — Memory
+<a name="stage-17"></a>
+<details>
+<summary><h4>💾 Stage 17 — Memory</h4></summary>
 
 **Objective:** Give agents memory that's useful across sessions, not an unmanaged, growing chat log.
 
@@ -458,9 +613,15 @@ Each stage follows this template:
 
 **Time Estimate:** 1.5 weeks.
 
----
+</details>
 
-## Stage 18 — Agent Evaluation
+
+### Production Readiness
+<a name="production-readiness"></a>
+
+<a name="stage-18"></a>
+<details>
+<summary><h4>📊 Stage 18 — Agent Evaluation</h4></summary>
 
 **Objective:** Move from "it seems to work" to measured, monitored, testable behavior — the difference between a demo and a production system.
 
@@ -483,9 +644,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1.5–2 weeks. **This is what separates hobby projects from hireable/sellable work.**
 
----
+</details>
 
-## Stage 19 — Deployment
+<a name="stage-19"></a>
+<details>
+<summary><h4>🚀 Stage 19 — Deployment</h4></summary>
 
 **Objective:** Ship agents as real, reachable, reliable services.
 
@@ -508,9 +671,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1.5–2 weeks.
 
----
+</details>
 
-## Stage 20 — Security
+<a name="stage-20"></a>
+<details>
+<summary><h4>🔒 Stage 20 — Security</h4></summary>
 
 **Objective:** Build agents that don't leak secrets, don't get hijacked, and respect access control — required before touching real client data.
 
@@ -533,9 +698,15 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week — but revisit this thinking in every subsequent project.
 
----
+</details>
 
-## Stage 21 — Production AI Agents (Build These)
+
+### Ship & Grow
+<a name="ship--grow"></a>
+
+<a name="stage-21"></a>
+<details>
+<summary><h4>🏭 Stage 21 — Production AI Agents (Build These)</h4></summary>
 
 **Objective:** Ship realistic, portfolio-grade agents covering the categories clients and employers actually ask for. Build each as a **separate, deployed, documented** project, applying Stages 18–20 to each:
 
@@ -557,9 +728,11 @@ Each stage follows this template:
 
 **Time Estimate:** 6–10 weeks total, spread across the roadmap rather than done all at once.
 
----
+</details>
 
-## Stage 22 — Portfolio
+<a name="stage-22"></a>
+<details>
+<summary><h4>💼 Stage 22 — Portfolio</h4></summary>
 
 **Objective:** Package 15+ projects into a portfolio that gets you interviews and clients.
 
@@ -571,9 +744,11 @@ Each stage follows this template:
 
 **Time Estimate:** Ongoing — allocate 1 full week at the end purely for polish.
 
----
+</details>
 
-## Stage 23 — Interview Preparation
+<a name="stage-23"></a>
+<details>
+<summary><h4>🎤 Stage 23 — Interview Preparation</h4></summary>
 
 **Objective:** Be ready for AI Agent Developer interviews at Big Tech and startups alike.
 
@@ -585,9 +760,11 @@ Each stage follows this template:
 
 **Time Estimate:** 2–3 weeks concentrated prep before interviews begin.
 
----
+</details>
 
-## Stage 24 — Freelancing
+<a name="stage-24"></a>
+<details>
+<summary><h4>💰 Stage 24 — Freelancing</h4></summary>
 
 **Objective:** Package everything above into sellable services.
 
@@ -599,9 +776,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1 week to build reusable templates (proposal, contract, pricing sheet).
 
----
+</details>
 
-## Stage 25 — Teaching AI Agents
+<a name="stage-25"></a>
+<details>
+<summary><h4>🎓 Stage 25 — Teaching AI Agents</h4></summary>
 
 **Objective:** Be able to teach this material as a course, workshop, or bootcamp.
 
@@ -613,11 +792,11 @@ Each stage follows this template:
 
 **Time Estimate:** 1–2 weeks for your first workshop; ongoing refinement after.
 
----
+</details>
 
-# MASTER DELIVERABLES
+## 🎯 Master Deliverables
 
-## 1. The 6-Month Roadmap (20 hrs/week ≈ 480 hours total)
+### 📅 1. The 6-Month Roadmap (20 hrs/week ≈ 480 hours total)
 
 | Month | Weeks | Stages Covered | Focus |
 |---|---|---|---|
@@ -632,7 +811,7 @@ Each stage follows this template:
 
 ---
 
-## 2. The 12-Month Roadmap (10 hrs/week ≈ 480 hours total)
+### 🗓️ 2. The 12-Month Roadmap (10 hrs/week ≈ 480 hours total)
 
 Same total hours and same stage order as the 6-month track, just stretched 2x:
 
@@ -647,7 +826,7 @@ This pace is more sustainable alongside a full-time job — don't compress it ju
 
 ---
 
-## 3. Notion Learning Tracker — Structure to Build
+### 🗂️ 3. Notion Learning Tracker — Structure to Build
 
 Since I can't hand you a live Notion template directly, here's the exact structure to recreate (5 minutes to set up):
 
@@ -664,7 +843,7 @@ Since I can't hand you a live Notion template directly, here's the exact structu
 
 ---
 
-## 4. GitHub Portfolio Plan
+### 🐙 4. GitHub Portfolio Plan
 
 - **One pinned "hub" repo** (e.g., `ai-agent-portfolio`) with a README that's an index: links + one-line descriptions of every project below.
 - **Individual repos, not monorepo**, for each of the 13 Stage 21 agents + your best Stage 7–9 work — separate repos are easier for a reviewer to scan quickly.
@@ -674,7 +853,7 @@ Since I can't hand you a live Notion template directly, here's the exact structu
 
 ---
 
-## 5. Certification Plan
+### 🎓 5. Certification Plan
 
 Certifications matter less than shipped projects in this field, but a few are worth it for credibility signaling, especially early in your job search:
 
@@ -684,7 +863,10 @@ Certifications matter less than shipped projects in this field, but a few are wo
 
 ---
 
-## 6. Top 100 AI Agent Developer Interview Questions (by topic)
+### 🎤 6. Top 100 AI Agent Developer Interview Questions (by topic)
+
+<details>
+<summary><b>Click to expand full list</b></summary>
 
 **Python/Engineering Fundamentals (1–10)**
 1. Explain the GIL and how it affects concurrent agent calls.
@@ -808,9 +990,14 @@ Certifications matter less than shipped projects in this field, but a few are wo
 99. How do you stay current as this field changes month to month?
 100. Walk me through your portfolio — which project are you proudest of, and why?
 
+</details>
+
 ---
 
-## 7. Top 100 AI Agent Projects to Build (by category)
+### 🛠️ 7. Top 100 AI Agent Projects to Build (by category)
+
+<details>
+<summary><b>Click to expand full list</b></summary>
 
 **RAG / Document Intelligence (1–15)**
 1. PDF Q&A over a personal document library
@@ -928,9 +1115,11 @@ Certifications matter less than shipped projects in this field, but a few are wo
 99. Voice-driven meeting assistant (audio in, structured notes out)
 100. Multi-agent "company simulation" (researcher + writer + critic + editor) as a framework-comparison showcase
 
+</details>
+
 ---
 
-## 8. Dependency Graph (Correct Learning Order)
+### 🕸️ 8. Dependency Graph (Correct Learning Order)
 
 ```
 Stage 1 (Python) ──┬──> Stage 2 (Git/GitHub)
@@ -980,7 +1169,7 @@ Stage 14 (Automation)              Stage 15/16 (LLM APIs)                Stage 1
 
 ---
 
-## 9. What to Learn vs. What to Skip (2026 Industry Demand)
+### 📈 9. What to Learn vs. What to Skip (2026 Industry Demand)
 
 **Learn — high demand, durable:**
 - RAG fundamentals (chunking, hybrid retrieval, eval) — still the #1 requested capability in real client/job work
@@ -1005,7 +1194,7 @@ Stage 14 (Automation)              Stage 15/16 (LLM APIs)                Stage 1
 
 ---
 
-## 10. Continuously Updated Reading List
+### 📖 10. Continuously Updated Reading List
 
 *(Search these by name for current content rather than relying on static links, since URLs/episodes/posts change constantly — this is a durable list of* **who** *to follow, not* **which specific post.***)*
 
@@ -1040,3 +1229,22 @@ Stage 14 (Automation)              Stage 15/16 (LLM APIs)                Stage 1
 ---
 
 *This roadmap is a living framework — the frameworks and providers named here (especially in Stages 8–16) will shift over the next 12 months. Re-check official docs at the start of each stage rather than treating this as a fixed syllabus.*
+
+---
+
+
+## 🤝 Contributing
+
+Found a broken resource, an outdated framework recommendation, or want to suggest a better project idea? PRs and issues are welcome — this field moves fast enough that a roadmap like this needs to stay a living document, not a static syllabus.
+
+## 📄 License
+
+Feel free to fork, adapt, and reuse this roadmap for your own learning or teaching. Attribution appreciated but not required.
+
+<div align="center">
+
+**⭐ If this roadmap helps you, consider starring the repo — it helps others find it too.**
+
+*Built for engineers who'd rather ship 15 real agents than read 15 chapters about them.*
+
+</div>
