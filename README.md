@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Image" src="https://github.com/user-attachments/assets/241d93d9-2621-4b58-8f8d-fbe9147afb78" />
+<img width="100%"  alt="Image" src="https://github.com/user-attachments/assets/7f3792c0-9e5a-4be8-87ad-425f0b4f46cd" />
 <br>
 
 ![Stages](https://img.shields.io/badge/STAGES-25-0E1526?style=for-the-badge&labelColor=0A0F1E&color=FFB454)
@@ -20,6 +20,7 @@
 ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
+![100% YouTube](https://img.shields.io/badge/resources-100%25_YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)
 
 </div>
 
@@ -28,14 +29,14 @@
 > [!TIP]
 > **This is not a "watch and forget" course.** It's a project-based system: 25 stages, each shipping a real, deployed artifact. By the end you'll have 15+ production-grade agents live on GitHub — the actual thing that gets you hired or hired *for*, not a certificate of completion.
 
+> [!NOTE]
+> **📺 Every learning resource in this roadmap is a YouTube channel, playlist, or video** — verified and linked directly, no Udemy/Coursera paywalls. Channel handles are given (e.g. `youtube.com/@LangChain`) so you can search and subscribe directly. Because AI tooling content ages fast, a few stages point you to a **search query** instead of one pinned video — that's intentional, not a cop-out, since the top result for a fast-moving topic is more current than anything pinned months ago.
+
 ---
 
 ## 🧭 How to Use This Roadmap
 
 This is project-based, 80/20, and unapologetically practical. Every stage assumes you **build something before moving on** — reading without shipping code is the #1 way people stall out on roadmaps like this. Each stage's *Skills* section tells you **what**; its *Practice / Mini Project* sections force you to **prove it**.
-
-> [!NOTE]
-> **On resources:** instead of pinning exact YouTube video titles or URLs (which get deleted, renamed, or outdated within months in a field moving this fast), each stage names the **creators, channels, and official docs** worth searching. Search `"[topic] 2026"` and you'll get current, working links instead of dead ones.
 
 <details>
 <summary><b>📐 Learning Philosophy (click to expand)</b></summary>
@@ -152,7 +153,7 @@ Copy this into your own README fork / Notion / issue tracker and check things of
 
 ## 📚 Stage-by-Stage Curriculum
 
-Each stage follows: **Objective · Why It Matters · Skills · Resources · Practice Tasks · Mini Project · Common Mistakes · Time Estimate**
+Each stage follows: **Objective · Why It Matters · Skills · 🎥 YouTube Resources · Practice Tasks · Mini Project · Common Mistakes · Time Estimate**
 
 > [!IMPORTANT]
 > All 100 interview questions are consolidated by topic in [Master Deliverable #6](#-6-top-100-ai-agent-developer-interview-questions-by-topic) instead of being repeated in every stage — same content, far easier to review before an interview.
@@ -173,10 +174,12 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** functions & closures, OOP (classes, inheritance, dataclasses), `async`/`await` and event loops, calling REST APIs with `requests`/`httpx`, JSON parsing/serialization, type hints (`typing`, `pydantic`), virtual environments (`venv`, `uv`, `poetry`), packaging a project (`pyproject.toml`), basic error handling and logging.
 
-**Resources:**
-- Official docs: docs.python.org, pydantic docs, httpx docs
-- Channels to search: Corey Schafer, ArjanCodes, mCoding (for async/typing deep dives), freeCodeCamp Python courses
-- Book: "Fluent Python" (Ramalho) — reference, not cover-to-cover
+**🎥 YouTube Resources:**
+- **freeCodeCamp.org** — full-length Python-for-beginners-through-OOP courses, built around real mini-projects at every stage. (`youtube.com/@freecodecamp`)
+- **Corey Schafer** — the sharpest deep-dives on OOP, decorators, and Python internals available for free; watch this after you know basic syntax. (`youtube.com/@coreyms`)
+- **Tech With Tim** — project-first Python (bots, APIs, and increasingly AI-agent/LangChain content as of 2025–2026). (`youtube.com/@TechWithTim`)
+- **ArjanCodes** — clean, production-quality Python patterns; watch once you have the basics down and want to write code that doesn't embarrass you in a PR review. (`youtube.com/@ArjanCodes`)
+
 
 **Practice Tasks:**
 1. Build a CLI tool with `argparse` that calls a public REST API and prints formatted JSON.
@@ -201,10 +204,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** branching strategies (feature branches, trunk-based), pull requests & code review etiquette, GitHub Actions basics (CI on push), writing a README that sells the project, tagging releases/semver.
 
-**Resources:**
-- Official docs: docs.github.com, git-scm.com/doc
-- Channels to search: freeCodeCamp Git & GitHub course, The Net Ninja
-- Practice sandbox: github.com/skills (GitHub's own interactive courses)
+**🎥 YouTube Resources:**
+- **freeCodeCamp.org** — "Git and GitHub for Beginners" full course. (`youtube.com/@freecodecamp`)
+- **The Net Ninja** — a clean, short-episode Git & GitHub playlist, good if you prefer bite-sized lessons over one long video. (`youtube.com/@NetNinja`)
+
 
 **Practice Tasks:**
 1. Create a repo, open a PR from a feature branch, and self-review it.
@@ -229,10 +232,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** tokens & tokenization, embeddings, context window limits & management, temperature/top-p sampling, prompt injection (concept-level), hallucinations and why they happen, function/tool calling, structured output (JSON mode / schema-constrained generation), streaming responses, cost optimization (token counting, caching, model tiering).
 
-**Resources:**
-- Official docs: docs.anthropic.com, platform.openai.com/docs
-- Search: Andrej Karpathy's "intro to LLMs" style content, 3Blue1Brown's transformer visualizations
-- Tool: OpenAI/Anthropic tokenizer playgrounds (for hands-on token counting)
+**🎥 YouTube Resources:**
+- **IBM Technology** — the cleanest 5–10 minute whiteboard-style explainers on tokens, embeddings, RAG, hallucination, and agent loops; start with "What are AI agents?". (`youtube.com/@IBMTechnology`)
+- **Andrej Karpathy** — "Let's build GPT: from scratch, in code, spelled out" is the single best deep-dive on what a token/embedding actually is under the hood. (`youtube.com/@AndrejKarpathy`)
+- **3Blue1Brown** — visual, animation-driven breakdown of transformers, attention, and how the math inside an LLM actually works. (`youtube.com/@3blue1brown`)
+
 
 **Practice Tasks:**
 1. Call an LLM API directly (no framework) and force structured JSON output matching a Pydantic schema.
@@ -257,9 +261,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** zero-shot, few-shot, chain-of-thought (CoT), ReAct (reason+act), self-consistency, prompt chaining, XML-structured prompting, persona prompting, output formatting constraints, prompt evaluation.
 
-**Resources:**
-- Official docs: docs.anthropic.com/prompt-engineering, OpenAI's prompt engineering guide
-- Search: "prompt engineering guide" (promptingguide.ai is a strong reference site)
+**🎥 YouTube Resources:**
+- **IBM Technology** — short explainers on prompt engineering technique categories (zero-shot, few-shot, CoT) that are a good primer before you go hands-on. (`youtube.com/@IBMTechnology`)
+- **Anthropic** — the official channel occasionally publishes prompt-engineering discussions straight from the team that builds the models. (`youtube.com/@anthropic-ai`)
+- Search **"ReAct prompting tutorial"** and **"chain of thought prompting explained"** directly — this is one of the fastest-moving corners of AI content, so a live search beats any single pinned video.
+
 
 **Practice Tasks — 30 Prompt Engineering Exercises** (build these into one repo, one file per technique):
 1–5: Zero-shot classification tasks (sentiment, intent, topic, spam, urgency) — compare accuracy vs a labeled test set.
@@ -292,9 +298,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** REST fundamentals, OAuth 2.0 flows, API key/auth management, webhooks (receiving and verifying them), rate limiting & backoff/retry strategies.
 
-**Resources:**
-- Official docs: any major API you pick (Stripe, GitHub, Google Calendar docs are all excellent teaching examples)
-- Search: "OAuth 2.0 explained" (Auth0's blog and diagrams are commonly recommended)
+**🎥 YouTube Resources:**
+- **Traversy Media** — REST API and OAuth crash courses that are single-session, practical builds. (`youtube.com/@TraversyMedia`)
+- **freeCodeCamp.org** — longer-form API development full courses if you want more depth than a crash course gives you. (`youtube.com/@freecodecamp`)
+
 
 **Practice Tasks:**
 1. Implement OAuth 2.0 login against a real provider (Google or GitHub).
@@ -319,9 +326,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** SQL fundamentals (joins, indexes, migrations), NoSQL basics (document stores), Redis (caching, pub/sub, simple queues), vector database concepts (similarity search, indexing strategies) across Pinecone, Qdrant, Chroma, Weaviate, and FAISS.
 
-**Resources:**
-- Official docs: postgresql.org/docs, redis.io/docs, and each vector DB's own docs (qdrant.tech, weaviate.io, docs.pinecone.io, trychroma.com)
-- Search: "SQL for data analysis" freeCodeCamp course; each vector DB vendor's own quickstart
+**🎥 YouTube Resources:**
+- **freeCodeCamp.org** — full SQL course plus a dedicated Redis crash course. (`youtube.com/@freecodecamp`)
+- **IBM Technology** — vector database concept explainers (why they exist, how similarity search works) before you touch any specific vendor. (`youtube.com/@IBMTechnology`)
+- Search each vector DB by name (**"Qdrant tutorial"**, **"Weaviate tutorial"**, **"Pinecone quickstart"**) — vendor-produced quickstart videos stay more current than third-party ones.
+
 
 **Practice Tasks:**
 1. Design and query a normalized SQL schema for a "customer support tickets" app.
@@ -352,9 +361,12 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** chunking strategies (fixed-size, semantic, recursive), embeddings selection, retrieval (dense, sparse, hybrid), reranking, metadata filtering, evaluation (retrieval precision/recall, answer faithfulness), production RAG concerns (freshness, incremental indexing, cost).
 
-**Resources:**
-- Official docs: LlamaIndex docs (excellent for RAG specifically), LangChain RAG docs
-- Search: "advanced RAG techniques" — Pinecone's and Weaviate's engineering blogs are frequently cited for this
+**🎥 YouTube Resources:**
+- **IBM Technology** — "What is Retrieval-Augmented Generation?" is the best 10-minute conceptual primer before you write any code. (`youtube.com/@IBMTechnology`)
+- **RAG Tutorial 2026: Complete Introduction to Retrieval Augmented Generation** — full from-scratch, beginner-friendly build. (`youtube.com/watch?v=vAK0iqA6-QI`)
+- **Complete RAG Tutorial 2026 (Free Labs)** — a hands-on crash course with accompanying free labs. (`youtube.com/watch?v=vT-DpLvf29Q`)
+- **Cole Medin** — strong on the harder edge of RAG (agentic retrieval, evaluation) once the basics above click. (`youtube.com/@ColeMedin`)
+
 
 **Practice Tasks:**
 1. Compare fixed-size vs semantic chunking on the same document set — measure retrieval quality.
@@ -380,9 +392,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** LCEL (LangChain Expression Language), chains vs agents, tool/function calling integration, document loaders & retrievers, memory modules, callbacks/tracing hooks (ties into Stage 18).
 
-**Resources:**
-- Official docs: python.langchain.com — treat this as primary; LangChain's API changes fast enough that third-party tutorials go stale quickly.
-- Search: LangChain's own official YouTube channel for release-specific walkthroughs
+**🎥 YouTube Resources:**
+- **LangChain (official)** — produced by the core maintainer team; the most idiomatic, canonical way to learn the framework. (`youtube.com/@LangChain`)
+- **LangChain & LangGraph Tutorials: From RAG to Multi-Agent Systems** — a full playlist walking through production-ready builds. (`youtube.com/playlist?list=PLAMHV77MSKJ7Pn_OwuGzbDPs_MOibBRP-`)
+- **Sam Witteveen** and **James Briggs** — two of the earliest and still most detailed LangChain walkthrough channels, notebook-driven. Search their channel names directly on YouTube.
+
 
 **Practice Tasks:**
 1. Build a chain that loads a document, retrieves relevant chunks, and answers with citations (this reuses Stage 7 work inside LangChain).
@@ -407,9 +421,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** state schemas, graph nodes & edges, conditional routing, persistent memory (checkpointing), multi-step workflows, human-in-the-loop interrupts.
 
-**Resources:**
-- Official docs: langchain-ai.github.io/langgraph
-- Search: LangChain's official channel for LangGraph-specific tutorials (this framework evolves fast — official docs over blog posts)
+**🎥 YouTube Resources:**
+- **LangChain (official)** — the LangGraph playlist is produced by the maintainers and tracks framework changes fastest. (`youtube.com/@LangChain`)
+- **LangGraph Complete Course For Beginners (From ZERO To HERO)** — a full beginner-to-competent walkthrough. (`youtube.com/watch?v=DtW_Lc9hYoU`)
+- **The Ultimate Roadmap to Becoming a LangChain & LangGraph Engineer (2026 Guide)** — useful as an orientation video before you start building. (`youtube.com/watch?v=3tvwvBWJuH8`)
+
 
 **Practice Tasks:**
 1. Build a 3-node graph: plan → execute → review, with conditional looping back to "plan" if "review" fails.
@@ -440,9 +456,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** agents (role, goal, backstory), tasks, crews & process types (sequential, hierarchical), tool assignment per agent, delegation between agents.
 
-**Resources:**
-- Official docs: docs.crewai.com
-- Search: CrewAI's official YouTube for framework-specific examples
+**🎥 YouTube Resources:**
+- **Krish Naik** — end-to-end agent-framework pipelines including CrewAI, taught project-first. (`youtube.com/@krishnaik06`)
+- Search **"CrewAI crash course 2026"** directly — CrewAI's own release cadence is fast enough that a fresh search consistently beats a single pinned video here.
+
 
 **Practice Tasks:**
 1. Build a 3-agent crew (researcher, writer, editor) working sequentially on one topic.
@@ -467,9 +484,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** conversable agents, group chat patterns, code-execution agents, human-in-the-loop via `UserProxyAgent`-style patterns.
 
-**Resources:**
-- Official docs: microsoft.github.io/autogen
-- Search: Microsoft's official AutoGen channel/blog for current examples (the framework has had major version changes — always check you're reading current-version docs)
+**🎥 YouTube Resources:**
+- **Krish Naik** — has dedicated AutoGen coverage ("AI Agents via Microsoft AutoGen"). (`youtube.com/@krishnaik06`)
+- ⚠️ **Accuracy note (2026):** Microsoft has shifted classic AutoGen into maintenance mode in favor of the broader **Microsoft Agent Framework**. Search for current Microsoft Agent Framework tutorials alongside legacy AutoGen content, and check the official Microsoft repo before investing deep time in AutoGen-specific patterns.
+
 
 **Practice Tasks:**
 1. Build a two-agent conversation where one agent writes code and another executes/critiques it.
@@ -500,6 +518,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 | **Semantic Kernel** | Enterprise .NET/Microsoft-stack integration | Strong for teams already on Azure/.NET | Smaller Python-first community than LangChain | Enterprise agent embedded in an existing .NET app |
 | **LlamaIndex** | RAG-first applications | Best-in-class retrieval/indexing abstractions | Less focused on general multi-step agent orchestration | Knowledge-base search agent over large document sets |
 
+**🎥 YouTube Resources:**
+- Re-watch the **LangChain official channel**, **Krish Naik**, and **Cole Medin** videos from Stages 8–11 back to back — the comparison clicks fastest right after building the same small agent in each framework yourself.
+- Search **"CrewAI vs LangGraph vs AutoGen 2026"** for current head-to-head comparison videos — this table gets reshuffled every few months as frameworks evolve.
+
 **Practice Task:** Take one real problem (pick from Stage 21's agent list) and write a one-page architecture decision record (ADR) justifying your framework choice, including what you'd reconsider if requirements changed.
 
 **Mini Project:** Rebuild the *same* small agent (e.g., a 2-step research-and-summarize agent) in three different frameworks and write a comparison of code size, debuggability, and latency/cost.
@@ -520,9 +542,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** MCP servers (exposing tools/resources), MCP clients (consuming them), resources vs tools vs prompts as MCP primitives, security considerations (auth, scoping, untrusted server risk).
 
-**Resources:**
-- Official docs: modelcontextprotocol.io — this is the primary source and moves fast; prefer it over third-party explainers
-- Search: Anthropic's and the broader community's official MCP examples/repos on GitHub
+**🎥 YouTube Resources:**
+- **MCP - Model Context Protocol End-To-End Course 2026** — a full crash-course playlist covering MCP servers and clients. (`youtube.com/playlist?list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs`)
+- **Model Context Protocol (MCP) Explained in 20 Minutes** — a fast, focused conceptual overview. (`youtube.com/watch?v=N3vHJcHBS-w`)
+- **Anthropic (official)** — MCP originated at Anthropic; the official channel is a primary source for protocol-level explainers. (`youtube.com/@anthropic-ai`)
+
 
 **Practice Tasks:**
 1. Build a minimal MCP server exposing one tool (e.g., a weather lookup) and connect it from an MCP-compatible client.
@@ -553,9 +577,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** trigger/action model, webhooks in/out, AI model nodes, error handling/retries, self-hosting n8n vs SaaS Make/Zapier.
 
-**Resources:**
-- Official docs: docs.n8n.io, make.com/en/help, zapier.com/help
-- Search: n8n's official YouTube channel, Make Academy
+**🎥 YouTube Resources:**
+- **n8n (official)** — the vendor's own channel, best for staying current with node/feature changes. (`youtube.com/@n8n-io`)
+- **N8N + Docker Setup Tutorial (2026)** — self-hosting n8n via Docker, step by step. (`youtube.com/watch?v=mUH3PUF5cJc`)
+- Search **"Make.com tutorial"** and **"Zapier tutorial for beginners"** directly for the SaaS alternatives — both vendors keep official onboarding content current on YouTube.
+
 
 **Practice Tasks:**
 1. Build a Zapier/Make flow: new email → LLM summarization → Slack notification.
@@ -580,9 +606,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** the Responses API, legacy Assistants API (know it exists, know its status — don't over-invest), function calling, structured outputs, vision input, audio (STT/TTS), image generation, built-in tools.
 
-**Resources:**
-- Official docs: platform.openai.com/docs — check for the current recommended API surface, since OpenAI has been consolidating around the Responses API
-- Search: OpenAI's official developer blog for migration guidance
+**🎥 YouTube Resources:**
+- **OpenAI (official)** — product walkthroughs and team interviews straight from the source. (`youtube.com/@OpenAI`)
+- **Traversy Media** — practical, single-session crash courses that are quick to update when OpenAI's API surface changes. (`youtube.com/@TraversyMedia`)
+
 
 **Practice Tasks:**
 1. Build a tool-calling flow entirely on the Responses API with structured-output validation.
@@ -607,9 +634,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** Anthropic Messages API (tool use), Gemini API (multimodal, long context), Groq (inference speed), Mistral API, OpenRouter (multi-provider routing), DeepSeek API (cost/performance positioning).
 
-**Resources:**
-- Official docs: docs.anthropic.com, ai.google.dev, console.groq.com/docs, docs.mistral.ai, openrouter.ai/docs, platform.deepseek.com
-- Search: each vendor's launch blog for current model lineups — this changes fast, always confirm rather than relying on memory
+**🎥 YouTube Resources:**
+- **Anthropic (official)** — the primary source for Claude/Messages API walkthroughs. (`youtube.com/@anthropic-ai`)
+- Search each remaining provider by name directly — **"Gemini API tutorial"**, **"Groq API tutorial"**, **"Mistral API tutorial"**, **"OpenRouter tutorial"**, **"DeepSeek API tutorial"** — since vendor-published quickstarts are the most reliably current source for fast-moving provider APIs.
+
 
 **Practice Tasks:**
 1. Build the same tool-calling agent against Anthropic and OpenAI SDKs; diff the tool-call formats.
@@ -634,9 +662,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** short-term memory (buffer/window), long-term memory (persisted facts/preferences), semantic memory (retrievable knowledge, ties to Stage 7), episodic memory (past interactions as retrievable units), vector memory (embedding-based recall).
 
-**Resources:**
-- Official docs: LangGraph's memory/checkpointing docs, Mem0's docs, LlamaIndex memory modules
-- Search: "agent memory architectures" — LangChain/Pinecone engineering blogs cover this well
+**🎥 YouTube Resources:**
+- **Cole Medin** — one of the few creators who treats agent memory (short-term vs long-term vs vector memory) as its own dedicated topic rather than a LangChain sub-feature. (`youtube.com/@ColeMedin`)
+- **IBM Technology** — conceptual grounding on memory types before you pick an implementation. (`youtube.com/@IBMTechnology`)
+
 
 **Practice Tasks:**
 1. Implement sliding-window short-term memory with automatic summarization on overflow.
@@ -667,9 +696,11 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** prompt/regression testing, benchmarking against a fixed task set, tracing (step-by-step visibility), observability (logs/metrics/alerts), cost monitoring per request/session.
 
-**Resources:**
-- Official docs: docs.smith.langchain.com (LangSmith), opentelemetry.io/docs, docs.helicone.ai
-- Search: LangSmith's and Helicone's official tutorials for agent-specific tracing setups
+**🎥 YouTube Resources:**
+- **LangSmith 101 for AI Observability | Full Walkthrough** — a complete tracing/observability walkthrough. (`youtube.com/watch?v=Iyc80hY2yYk`)
+- **LangSmith Tutorial: Observability and Tracing for AI Agents** — focused specifically on agent tracing patterns. (`youtube.com/watch?v=EdzAH5_PppM`)
+- **LangSmith Crash Course (CampusX)** — a structured beginner-to-competent masterclass with accompanying code. (`youtube.com/watch?v=4FFspU4riHk`)
+
 
 **Practice Tasks:**
 1. Instrument an earlier agent with LangSmith (or equivalent) and inspect a full multi-step trace.
@@ -694,9 +725,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** Docker, FastAPI (serving agents as an API), deploying to Railway/Render/Vercel, AWS basics (EC2/Lambda/S3 working knowledge), CI/CD (ties to Stage 2).
 
-**Resources:**
-- Official docs: fastapi.tiangolo.com, docs.docker.com, docs.railway.app, render.com/docs, vercel.com/docs, docs.aws.amazon.com
-- Search: FastAPI's official tutorial, "Docker for Python developers" walkthroughs
+**🎥 YouTube Resources:**
+- **TechWorld with Nana** — widely considered the strongest free Docker educator on YouTube; start with her "Docker Tutorial for Beginners." (`youtube.com/@TechWorldwithNana`)
+- **Traversy Media** — a fast, practical FastAPI crash course to pair with Nana's Docker content. (`youtube.com/@TraversyMedia`)
+
 
 **Practice Tasks:**
 1. Wrap an agent in a FastAPI service with a streaming `/chat` endpoint.
@@ -721,9 +753,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Skills:** prompt injection (understanding and mitigating), jailbreak awareness, secrets management, API key rotation/scoping, authentication vs authorization, handling PII responsibly.
 
-**Resources:**
-- Official docs/reference: OWASP Top 10 for LLM Applications (owasp.org)
-- Search: Anthropic's and OpenAI's official platform security documentation
+**🎥 YouTube Resources:**
+- **IBM Technology** — clear explainers on prompt injection and LLM-application security concepts. (`youtube.com/@IBMTechnology`)
+- Search **"OWASP top 10 LLM applications explained"** directly for current video walkthroughs of the standard reference framework, since OWASP's list itself is revised periodically.
+
 
 **Practice Tasks:**
 1. Add input sanitization/guardrails to an agent that reads untrusted content (emails, web pages, uploads).
@@ -764,6 +797,9 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 12. **Legal Assistant (demo)** — clause extraction/summarization with **explicit "not legal advice" disclaimers** and human review gates.
 13. **Medical Assistant (demo)** — general health-information lookup with **explicit "not medical advice" disclaimers**, strong guardrails against diagnosis-like claims, and mandatory human-provider framing. Keep this clearly scoped as a demo.
 
+**🎥 YouTube Resources:**
+- Revisit the **LangChain official**, **Cole Medin**, and **IBM Technology** channels from earlier stages — at this point you're combining RAG + tools + memory + eval, so the relevant videos are the ones from Stages 7, 9, 17, and 18, applied together.
+
 **Common Mistakes:** 13 thin wrappers around one RAG template with no differentiation; skipping human-in-the-loop/escalation design on sensitive domains (HR, legal, medical); no disclaimers/scope limits on the legal/medical demos.
 
 **Time Estimate:** 6–10 weeks total, spread across the roadmap rather than done all at once.
@@ -777,6 +813,9 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 **Objective:** Package 15+ projects into a portfolio that gets you interviews and clients.
 
 **For every project, document:** Problem (one paragraph, no fluff) · Architecture (a diagram of data flow) · Tech Stack (exact tools/models used) · Folder Structure (clean, browsable) · Features (demo-able bullets) · Deployment (live link, or screen recording if not) · GitHub README (your most-read artifact — treat it like marketing copy) · Demo (60–90 second walkthrough video).
+
+**🎥 YouTube Resources:**
+- Search **"GitHub README tutorial"** and **"how to write a great project README"** directly — this is a fast-changing, best-practices-driven topic where a current video beats an old pinned one.
 
 **Practice Task:** Audit your best 3 existing projects against this checklist before building anything new.
 
@@ -794,6 +833,10 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Cover:** Coding questions (standard DS&A fluency, plus live tool-calling-loop implementation) · System design (RAG system design, multi-tenant agent platform, cost/latency-at-scale design) · AI agent architecture (framework justification from Stage 12, memory design from Stage 17, eval strategy from Stage 18) · Behavioral (STAR-format stories from Stage 21 projects — a real debugged failure beats a clean success story) · Take-home assignments (practice building agent + eval + writeup in a tight timebox — common for this specific role).
 
+**🎥 YouTube Resources:**
+- **Krish Naik** and **freeCodeCamp.org** both publish AI/ML interview-prep content periodically — search their channels for interview content dated to this year specifically. (`youtube.com/@krishnaik06`, `youtube.com/@freecodecamp`)
+- Search **"system design interview AI agents"** directly for current mock-interview and walkthrough videos, since this is a newer interview category with content still catching up to demand.
+
 **Practice Task:** Run 3 mock system-design interviews designing agent systems specifically, not generic backend systems.
 
 **Common Mistakes:** over-preparing generic SWE content while under-preparing agent-architecture questions this role specifically tests; no rehearsed story about debugging a production agent failure.
@@ -810,6 +853,9 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 
 **Cover:** Pricing (fixed-project vs retainer vs value-based; pricing maintenance separately from build) · Client communication (set expectations about hallucination/cost variability before the project starts) · Discovery calls (a repeatable scoping question framework) · Proposal writing (scope, timeline, deliverables, explicit exclusions) · Contracts (IP ownership, data handling/liability — especially relevant given Stage 21's legal/medical categories) · Maintenance (ongoing monitoring sold as a service, model-upgrade migrations, cost creep management).
 
+**🎥 YouTube Resources:**
+- Search **"freelance developer pricing 2026"** and **"how to write a client proposal"** directly — general freelance-business channels turn over quickly, so a fresh search will outperform any single pinned recommendation here.
+
 **Practice Task:** Write a full proposal with pricing for a fictional customer-support-agent client, using your Stage 21 project as the reference implementation.
 
 **Common Mistakes:** one-time pricing with no recurring maintenance offer (real revenue left on the table); vague scoping leading to endless scope creep; no contract language on code/data ownership.
@@ -825,6 +871,9 @@ Each stage follows: **Objective · Why It Matters · Skills · Resources · Prac
 **Objective:** Be able to teach this material as a course, workshop, or bootcamp.
 
 **Cover:** Explaining concepts (analogies for token/embedding/agent-loop ideas that land with non-experts) · Workshops (2–3 hour structure: concept → live build → exercise → Q&A) · Bootcamps (multi-week curriculum structure — this roadmap is a template) · Assignment design (clear success criteria, modeled on this roadmap's Practice Tasks) · Student evaluation (rubrics for project-based work, not multiple-choice quizzes).
+
+**🎥 YouTube Resources:**
+- Search **"how to teach a coding bootcamp"** and **"how to design a technical workshop"** directly — this is the most generic, least AI-specific stage, so general instructional-design channels (rather than AI-specific ones) are the better search target.
 
 **Practice Task:** Turn Stage 7 (RAG) into a 2-hour workshop outline with a live-coding segment and a take-home exercise.
 
@@ -1234,51 +1283,49 @@ Stage 14 (Automation)              Stage 15/16 (LLM APIs)                Stage 1
 
 ---
 
-### 📖 10. Continuously Updated Reading List
+### 📖 10. Master YouTube Channel List (All Resources, One Place)
 
-*(Search these by name for current content rather than relying on static links, since URLs/episodes/posts change constantly — this is a durable list of* **who** *to follow, not* **which specific post.***)*
+*(Every channel/playlist referenced across all 25 stages, consolidated here for quick subscribing. All links are YouTube — no paywalled courses.)*
 
-**Books (durable reference, not agent-specific but foundational):**
-- *Fluent Python* — Luciano Ramalho (Stage 1 reference)
-- *Designing Data-Intensive Applications* — Martin Kleppmann (Stage 6/19 systems thinking)
-- *Building LLM Apps* / similar current O'Reilly-style titles — search for the current edition, this category updates fast
+**🐍 Python & Engineering Fundamentals**
+- freeCodeCamp.org — `youtube.com/@freecodecamp`
+- Corey Schafer — `youtube.com/@coreyms`
+- Tech With Tim — `youtube.com/@TechWithTim`
+- ArjanCodes — `youtube.com/@ArjanCodes`
+- The Net Ninja — `youtube.com/@NetNinja`
 
-**Official Docs (bookmark these — they're your most reliable, current source throughout the roadmap):**
-- docs.anthropic.com, platform.openai.com/docs, ai.google.dev
-- python.langchain.com, langchain-ai.github.io/langgraph, docs.crewai.com, microsoft.github.io/autogen
-- modelcontextprotocol.io
-- docs.smith.langchain.com, docs.helicone.ai, opentelemetry.io/docs
+**🧠 LLM Fundamentals & Concepts**
+- IBM Technology — `youtube.com/@IBMTechnology` (the single most-used channel across this roadmap — RAG, embeddings, agents, hallucination, security concepts)
+- Andrej Karpathy — `youtube.com/@AndrejKarpathy`
+- 3Blue1Brown — `youtube.com/@3blue1brown`
 
-**Blogs/Newsletters worth following (search for current posts):**
-- Anthropic's and OpenAI's official engineering/research blogs
-- LangChain's official blog (framework-specific, high signal for LangGraph/LangChain changes)
-- Pinecone's and Weaviate's engineering blogs (strong RAG-specific technical content)
-- A general AI-industry newsletter (e.g., search "best AI engineering newsletter 2026" periodically — this category turns over)
+**🦜 Frameworks — LangChain, LangGraph, CrewAI, AutoGen, MCP**
+- LangChain (official) — `youtube.com/@LangChain`
+- Krish Naik — `youtube.com/@krishnaik06`
+- Cole Medin — `youtube.com/@ColeMedin`
+- Sam Witteveen, James Briggs — search directly (long-running, notebook-driven LangChain channels)
 
-**Podcasts (search for current episodes):**
-- Any podcast run by practitioners actively shipping agent products — prioritize recency over reputation here, since guidance from 2023–2024 episodes is often stale for framework-specific advice
+**🏢 Official Vendor Channels**
+- Anthropic — `youtube.com/@anthropic-ai`
+- OpenAI — `youtube.com/@OpenAI`
+- n8n — `youtube.com/@n8n-io`
 
-**YouTube channels (search each for current content, don't rely on old cached links):**
-- Official channels: LangChain, CrewAI, Anthropic, OpenAI's developer channel, n8n
-- Independent educators: search "AI agent development 2026" and filter by upload date — prioritize anything posted in the last 3 months given how fast this space moves
+**🚀 Deployment & DevOps**
+- TechWorld with Nana — `youtube.com/@TechWorldwithNana`
+- Traversy Media — `youtube.com/@TraversyMedia`
 
-**GitHub repos worth watching:**
-- The official repos for LangChain, LangGraph, CrewAI, AutoGen, and MCP — star and watch releases, since breaking changes are common and release notes are the fastest way to stay current
-- Search "awesome ai agents" on GitHub for community-maintained curated lists — these get updated more often than any static document (including this one) can
-
----
-
-*This roadmap is a living framework — the frameworks and providers named here (especially in Stages 8–16) will shift over the next 12 months. Re-check official docs at the start of each stage rather than treating this as a fixed syllabus.*
+> [!WARNING]
+> **Channel content ages.** A creator's best video on a fast-moving framework (LangGraph, MCP, CrewAI especially) might be 6 months stale by the time you watch it. Where this roadmap points you to a search query instead of a fixed link, that's deliberate — always sort by upload date and prefer content from the last 3–6 months for anything framework-version-specific.
 
 ---
 
 
 > [!WARNING]
-> This field moves fast enough that the specific frameworks and providers named here (especially Stages 8–16) will shift over the next 12 months. Re-check official docs at the start of each stage rather than treating this as a fixed syllabus.
+> This field moves fast enough that the specific frameworks and providers named here (especially Stages 8–16) will shift over the next 12 months. Re-check official docs and search for fresh videos at the start of each stage rather than treating this as a fixed syllabus.
 
 ## 🤝 Contributing
 
-Found a broken resource, an outdated framework recommendation, or want to suggest a better project idea? PRs and issues are welcome — a roadmap in this field needs to stay a living document, not a static syllabus.
+Found a broken resource, an outdated framework recommendation, or want to suggest a better project idea (or YouTube channel)? PRs and issues are welcome — a roadmap in this field needs to stay a living document, not a static syllabus.
 
 ## 📄 License
 
