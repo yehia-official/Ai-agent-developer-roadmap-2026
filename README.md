@@ -34,6 +34,11 @@
 
 ---
 
+> [!NOTE]
+> Found a broken YouTube link or a practical improvement? Check the [contribution guide](CONTRIBUTING.md) and open a focused issue or pull request.
+
+---
+ 
 ## 🧭 How to Use This Roadmap
 
 This is project-based, 80/20, and unapologetically practical. Every stage assumes you **build something before moving on** — reading without shipping code is the #1 way people stall out on roadmaps like this. Each stage's *Skills* section tells you **what**; its *Practice / Mini Project* sections force you to **prove it**.
