@@ -1,0 +1,40 @@
+name: Suggest a roadmap improvement
+description: Propose a specific improvement to a stage, project, or learning resource.
+title: "[Roadmap]: "
+labels: []
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does this apply?
+      options:
+        - Foundations (Stages 1–7)
+        - Core Agent Building (Stages 8–12)
+        - Multi-Agent and Protocols (Stages 13–16)
+        - Tooling and Breadth (Stages 17–20)
+        - Production Readiness (Stage 21)
+        - Portfolio, Interviews, Freelancing, or Teaching (Stages 22–25)
+        - Overall roadmap
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What should be improved?
+      description: Point to the relevant section and explain the issue or gap.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe a practical change and why it helps learners.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Supporting references (optional)
+      description: Add direct links to official documentation or publicly accessible learning resources.
+    validations:
+      required: false
